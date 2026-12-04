@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-11-06T01:49:29.369+00:00",
+  "deadline_utc": "2026-12-04T01:49:29.369+00:00",
+  "finalized_utc": "2026-12-04T01:49:30.207+00:00",
+  "completed_slots": 106,
+  "missing_slots": [
+    1,
+    6,
+    10,
+    12,
+    14,
+    18
+  ],
+  "valid_http_attempts": 1684,
+  "total_http_attempts": 1712,
+  "discovery_ids": 3465
+}

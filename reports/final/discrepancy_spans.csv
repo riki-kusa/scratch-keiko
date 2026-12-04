@@ -1,0 +1,17 @@
+﻿route,project_id,first_utc,last_utc,observed_span_hours,max_gap_hours,paired_mismatches,distinct_http_dates,distinct_body_hashes,low_age_pairs,same_list_fields,origin_staleness_candidate,state
+anchor-title:0,1399147684,2026-11-06T01:49:35.616+00:00,2026-11-19T01:50:43.802+00:00,312.019,28.347,14,14,10,14,True,True,unresolved-at-last-pair
+author:MaterArc,848752707,2026-11-12T01:51:13.676+00:00,2026-11-12T01:51:13.676+00:00,0.0,,1,1,1,0,True,False,observed-match
+author:MaterArc,848752707,2026-11-14T01:51:17.678+00:00,2026-11-14T01:51:17.678+00:00,0.0,,1,1,1,0,True,False,observed-match
+author:MaterArc,848752707,2026-11-17T01:51:07.633+00:00,2026-11-17T01:51:07.633+00:00,0.0,,1,1,1,0,True,False,observed-match
+author:MaterArc,848752707,2026-11-19T01:51:11.942+00:00,2026-11-19T01:51:11.942+00:00,0.0,,1,1,1,0,True,False,observed-match
+author:MaterArc,848752707,2026-11-23T01:51:07.738+00:00,2026-11-23T01:51:07.738+00:00,0.0,,1,1,1,0,True,False,observed-match
+author:MaterArc,848752707,2026-11-29T01:51:15.749+00:00,2026-11-29T01:51:15.749+00:00,0.0,,1,1,1,0,True,False,observed-match
+author:griffpatch,1399147684,2026-11-06T01:50:07.535+00:00,2026-11-25T01:51:17.785+00:00,456.02,28.347,20,20,14,9,False,False,observed-match
+author:griffpatch,1399147684,2026-11-27T01:51:17.849+00:00,2026-12-03T01:51:15.846+00:00,143.999,24.003,7,7,4,3,False,False,unresolved-at-last-pair
+check-title:385140042,385140042,2026-11-06T01:50:53.544+00:00,2026-11-14T01:51:45.803+00:00,192.015,28.341,9,9,1,9,True,True,observed-match
+check-title:385140042,385140042,2026-11-28T01:51:45.727+00:00,2026-12-03T01:51:41.920+00:00,119.999,24.002,6,6,1,6,True,True,unresolved-at-last-pair
+check-title:708283241,708283241,2026-11-06T01:50:57.592+00:00,2026-12-03T01:51:47.896+00:00,648.014,28.342,28,28,1,28,True,True,unresolved-at-last-pair
+check-title:848752707,848752707,2026-11-06T01:50:55.610+00:00,2026-12-03T01:51:45.907+00:00,648.014,28.341,28,28,2,28,False,False,unresolved-at-last-pair
+explore:es,874061786,2026-11-06T01:49:59.611+00:00,2026-11-06T01:49:59.611+00:00,0.0,,1,1,1,1,True,False,unresolved-at-last-pair
+explore:ja,874061786,2026-11-16T01:50:59.815+00:00,2026-12-02T01:51:01.896+00:00,384.001,384.001,2,2,2,2,False,False,unresolved-at-last-pair
+search:2,1399150481,2026-11-06T01:49:45.697+00:00,2026-11-06T01:49:45.697+00:00,0.0,,1,1,1,1,True,False,unresolved-at-last-pair
